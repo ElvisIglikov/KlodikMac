@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><!-- Клодик: те же прямоугольники, что в figura.swift. Персонаж принадлежит Anthropic -->
+<g transform="translate(100 104) scale(1.45) translate(-100 -50)">
+<rect x="55" y="87" width="90" height="8" rx="4" fill="#000" opacity=".13"/>
+<g fill="#DA7758"><rect x="60" y="10" width="80" height="60"/><rect x="40" y="30" width="24" height="20"/><rect x="136" y="30" width="24" height="20"/><path d="M60 66h10v24H60zM80 66h10v24H80zM110 66h10v24h-10zM130 66h10v24h-10z"/></g>
+<path d="M70 21h10v12H70zM120 21h10v12h-10z" fill="#0A0A0A"/>
+</g></svg>
